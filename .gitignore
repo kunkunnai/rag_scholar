@@ -1,0 +1,13 @@
+.env        
+__pycache__/
+*.pyc
+.DS_Store
+Mineru_Models
+mineru_output
+qdrant_db
+*.log
+*.pkl
+*.json
+*.csv
+fine_tuned_bge_m3_eeg_qlora
+downloaded_papers
